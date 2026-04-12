@@ -1,4 +1,4 @@
-# Task 4 — Sales Prediction Using Python
+# Task 4 - Sales Prediction Using Python
 ### CodeAlpha Data Science Internship
 
 ---
@@ -29,7 +29,7 @@ This project builds regression models to **predict product sales** based on adve
 | **TV** | Advertising budget spent on TV (thousands of dollars) |
 | **Radio** | Advertising budget spent on Radio (thousands of dollars) |
 | **Newspaper** | Advertising budget spent on Newspaper (thousands of dollars) |
-| **Sales** | Product sales in units (thousands) — **target variable** |
+| **Sales** | Product sales in units (thousands) - **target variable** |
 
 ---
 
@@ -48,10 +48,10 @@ scikit-learn        # model training and evaluation
 ## 🔄 Data Preprocessing
 
 1. **Loaded dataset** with index column dropped
-2. **Verified data quality** — no missing values or duplicate rows found
-3. **Defined features** — TV, Radio, Newspaper as input features
-4. **Defined target** — Sales as the output variable
-5. **Train/test split** — 80% training, 20% test (random state = 42)
+2. **Verified data quality** - no missing values or duplicate rows found
+3. **Defined features** - TV, Radio, Newspaper as input features
+4. **Defined target** - Sales as the output variable
+5. **Train/test split** - 80% training, 20% test (random state = 42)
 
 ---
 
@@ -76,9 +76,9 @@ Three regression models trained and compared:
 
 | Metric | Description |
 |---|---|
-| **MAE** | Mean Absolute Error — average magnitude of prediction error |
-| **RMSE** | Root Mean Squared Error — penalises large errors more heavily |
-| **R²** | Coefficient of Determination — proportion of variance explained |
+| **MAE** | Mean Absolute Error - average magnitude of prediction error |
+| **RMSE** | Root Mean Squared Error - penalises large errors more heavily |
+| **R²** | Coefficient of Determination - proportion of variance explained |
 
 ### 4. Visualisations
 - R² comparison bar chart across all three models
@@ -93,7 +93,7 @@ Three regression models trained and compared:
 |---|---|
 | **TV is the strongest driver** | Highest correlation (~0.78) with Sales and top feature importance score |
 | **Radio has moderate impact** | Positive correlation, second most important feature |
-| **Newspaper has minimal effect** | Lowest correlation and feature importance — budget may be better spent elsewhere |
+| **Newspaper has minimal effect** | Lowest correlation and feature importance - budget may be better spent elsewhere |
 | **Non-linearity present** | Random Forest outperforms linear models, indicating non-linear advertising effects |
 
 ---
@@ -112,5 +112,5 @@ pip install pandas numpy matplotlib seaborn scikit-learn
 
 ## 📌 Notes
 
-- The dataset path is set to `../Advertising.csv` — the CSV lives one level above the notebook folder
+- The dataset path is set to `../Advertising.csv` - the CSV lives one level above the notebook folder
 - Random state is fixed at 42 for full reproducibility across runs

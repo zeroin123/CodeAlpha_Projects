@@ -1,4 +1,4 @@
-# Task 3 — Car Price Prediction with Machine Learning
+# Task 3 - Car Price Prediction with Machine Learning
 ### CodeAlpha Data Science Internship
 
 ---
@@ -28,7 +28,7 @@ This project trains regression models to **predict the selling price of used car
 | **Columns** | 9 |
 | **Car_Name** | Model name of the car |
 | **Year** | Year the car was originally purchased |
-| **Selling_Price** | Price at which the car is being sold (lakhs) — **target variable** |
+| **Selling_Price** | Price at which the car is being sold (lakhs) - **target variable** |
 | **Present_Price** | Current ex-showroom price (lakhs) |
 | **Driven_kms** | Total kilometers driven |
 | **Fuel_Type** | Petrol / Diesel / CNG |
@@ -52,11 +52,11 @@ scikit-learn        # preprocessing, model training, and evaluation
 
 ## 🔄 Feature Engineering & Preprocessing
 
-1. **Created `Car_Age`** — derived as `2025 - Year`; captures depreciation more intuitively than raw year
-2. **Dropped `Car_Name`** — too many unique string values, not encodable simply without target encoding
-3. **Dropped `Year`** — replaced by `Car_Age`
+1. **Created `Car_Age`** - derived as `2025 - Year`; captures depreciation more intuitively than raw year
+2. **Dropped `Car_Name`** - too many unique string values, not encodable simply without target encoding
+3. **Dropped `Year`** - replaced by `Car_Age`
 4. **Label-encoded** `Fuel_Type`, `Selling_type`, and `Transmission` to numeric values
-5. **Train/test split** — 80% training, 20% test (random state = 42)
+5. **Train/test split** - 80% training, 20% test (random state = 42)
 
 ---
 
@@ -82,9 +82,9 @@ Three regression models trained and compared:
 
 | Metric | Description |
 |---|---|
-| **MAE** | Mean Absolute Error — average prediction error in lakhs |
-| **RMSE** | Root Mean Squared Error — heavier penalty for large errors |
-| **R²** | Coefficient of Determination — proportion of price variance explained |
+| **MAE** | Mean Absolute Error - average prediction error in lakhs |
+| **RMSE** | Root Mean Squared Error - heavier penalty for large errors |
+| **R²** | Coefficient of Determination - proportion of price variance explained |
 
 ### 4. Visualisations
 - R² comparison bar chart across all three models
@@ -97,7 +97,7 @@ Three regression models trained and compared:
 
 | Insight | Detail |
 |---|---|
-| **Present Price is top predictor** | Highest correlation and feature importance — cars with higher showroom prices retain better resale value |
+| **Present Price is top predictor** | Highest correlation and feature importance - cars with higher showroom prices retain better resale value |
 | **Car Age drives depreciation** | Older cars sell for significantly less; second most important feature |
 | **Diesel > Petrol resale value** | Diesel cars command higher median selling prices in the Indian market |
 | **Automatic > Manual pricing** | Automatic transmission cars sell at a premium over Manual |
@@ -119,6 +119,6 @@ pip install pandas numpy matplotlib seaborn scikit-learn
 
 ## 📌 Notes
 
-- The dataset path is set to `../car data.csv` — the CSV lives one level above the notebook folder
+- The dataset path is set to `../car data.csv` - the CSV lives one level above the notebook folder
 - `Car_Age` is calculated relative to 2025; update this value in the notebook if running in a future year
 - Random state is fixed at 42 for full reproducibility
